@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-snowflake"
+version = "0.1.0"
+category = "data-science"
+description = "Snowflake cloud data platform integration for SigmaOS"
