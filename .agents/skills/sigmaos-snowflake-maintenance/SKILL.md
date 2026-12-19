@@ -1,6 +1,6 @@
 ---
 name: sigmaos-snowflake-maintenance
-description: Maintain SigmaOS-snowflake (system): Snowflake cloud data platform integration for SigmaOS
+description: "Maintain SigmaOS-snowflake (system): Snowflake cloud data platform integration for SigmaOS"
 ---
 
 # SigmaOS-snowflake Maintenance & Parity Skill
